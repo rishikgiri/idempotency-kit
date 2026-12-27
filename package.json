@@ -1,0 +1,48 @@
+{
+  "name": "@rkgiri/idempotency-kit",
+  "version": "0.1.0",
+  "description": "Stops double payments and double orders when a request arrives twice.",
+  "keywords": [
+    "idempotency",
+    "payments",
+    "express",
+    "redis",
+    "api"
+  ],
+  "homepage": "https://rishikeshkumar.com/node-packages/idempotency-kit/",
+  "license": "MIT",
+  "author": "Rishikesh Giri (https://rishikeshkumar.com)",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./types/index.d.ts",
+  "files": [
+    "src",
+    "types"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishikgiri/idempotency-kit.git"
+  },
+  "bugs": "https://github.com/rishikgiri/idempotency-kit/issues",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "devDependencies": {
+    "express": "^5.3.0",
+    "ioredis": "^6.2.0",
+    "redis": "^6.4.0"
+  }
+}
