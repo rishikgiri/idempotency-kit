@@ -1,15 +1,24 @@
 {
   "name": "@rkgiri/idempotency-kit",
-  "version": "0.1.0",
-  "description": "Stops double payments and double orders when a request arrives twice.",
+  "version": "0.1.1",
+  "description": "Idempotency keys for Node.js and Express: stops double payments and double orders when a request arrives twice.",
   "keywords": [
     "idempotency",
+    "idempotency-key",
     "payments",
     "express",
+    "middleware",
     "redis",
-    "api"
+    "api",
+    "retry",
+    "duplicate-requests"
   ],
   "homepage": "https://rishikeshkumar.com/node-packages/idempotency-kit/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishikgiri/idempotency-kit.git"
+  },
+  "bugs": "https://github.com/rishikgiri/idempotency-kit/issues",
   "license": "MIT",
   "author": "Rishikesh Giri (https://rishikeshkumar.com)",
   "type": "module",
@@ -32,11 +41,6 @@
   "publishConfig": {
     "access": "public"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/rishikgiri/idempotency-kit.git"
-  },
-  "bugs": "https://github.com/rishikgiri/idempotency-kit/issues",
   "scripts": {
     "test": "node --test \"test/*.test.js\""
   },
